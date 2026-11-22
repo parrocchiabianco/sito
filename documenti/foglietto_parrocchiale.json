@@ -1,116 +1,8 @@
 {
   "parrocchia": "Parrocchia Tutti i Santi - Bianco",
-  "periodo": "dal 15 al 22 Novembre 2026",
+  "periodo": "dal 22 al 29 Novembre 2026",
   "telefono": "0964 911 558",
   "giorni": [
-    {
-      "data": "Domenica 15",
-      "ricorrenza": "XXXIII Domenica del T.O. - Giornata del Povero",
-      "celebrazioni": [
-        {
-          "ora": "8.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Zara ROLANDO",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "10.00",
-          "descrizione": "S. Messa",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "10.15",
-          "descrizione": "S. Messa (Per Catechesi)",
-          "intenzioni": null,
-          "luogo": "ORATORIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "TRIGESIMO di PELLE MARIA",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Lunedì 16",
-      "ricorrenza": "S. Margherita di Scozia / S. Gertrude",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Marafioti ANTONIO, Carlino GIOVANNI e LUIGI",
-          "luogo": "S. FRANCESCO"
-        }
-      ]
-    },
-    {
-      "data": "Martedì 17",
-      "ricorrenza": "S. Elisabetta di Ungheria",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "De Pasquale ANNA, Caruso GIUSEPPE, MARIA e Farcomeni ANNUNZIATA",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Mercoledì 18",
-      "ricorrenza": "Dedicazione delle basiliche dei Santi Pietro e Paolo",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "FRANCO Nirta",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "21.00",
-          "descrizione": "S. Rosario",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Giovedì 19",
-      "ricorrenza": "S. Matilde",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa (Segue ADORAZIONE EUCARISTICA)",
-          "intenzioni": "FRANCESCA e BRUNO",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Venerdì 20",
-      "ricorrenza": "S. Ottavio",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Gullace GIUSEPPE",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Sabato 21",
-      "ricorrenza": "Presentazione della beata Vergine Maria",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa (In onore del Sacro Cuore di Gesù e Maria)",
-          "intenzioni": null,
-          "luogo": "S. MARINA"
-        }
-      ]
-    },
     {
       "data": "Domenica 22",
       "ricorrenza": "XXXIV del T.O. - Nostro Signore Gesù Cristo Re dell'Universo",
@@ -123,7 +15,7 @@
         },
         {
           "ora": "10.00",
-          "descrizione": "S. Messa",
+          "descrizione": "S. Messa (Ringraziamento a S. Charbel)",
           "intenzioni": null,
           "luogo": "SANTUARIO"
         },
@@ -140,7 +32,126 @@
           "luogo": "SANTUARIO"
         }
       ]
+    },
+    {
+      "data": "Lunedì 23",
+      "ricorrenza": "S. Clemente I / S. Colombano",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "TITO Battaglia",
+          "luogo": "S. FRANCESCO"
+        }
+      ]
+    },
+    {
+      "data": "Martedì 24",
+      "ricorrenza": "Ss. Andrea Dung-Lac e Compagna",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "BENIAMINO Muscatello",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.45",
+          "descrizione": "Lectio Divina",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Mercoledì 25",
+      "ricorrenza": "S. Caterina di Alessandria",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "Per le anime del Purgatorio e Defunti, MIMMO",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "19.00",
+          "descrizione": "Lectio Divina",
+          "intenzioni": null,
+          "luogo": "ORATORIO"
+        }
+      ]
+    },
+    {
+      "data": "Giovedì 26",
+      "ricorrenza": "S. Giacomo Alberione",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa (Segue ADORAZIONE EUCARISTICA)",
+          "intenzioni": "Paletta LEONARDO",
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Venerdì 27",
+      "ricorrenza": "Beata Vergine Maria della Medaglia Miracolosa",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "MIMMO Gemelli",
+          "luogo": "S. FRANCESCO"
+        },
+        {
+          "ora": "21.00",
+          "descrizione": "Rosario con Supplica alla Madonna della Medaglia Miracolosa",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Sabato 28",
+      "ricorrenza": "S. Giacomo della Marca",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": null,
+          "luogo": "S. MARINA"
+        }
+      ]
+    },
+    {
+      "data": "Domenica 29",
+      "ricorrenza": "I Domenica di Avvento",
+      "celebrazioni": [
+        {
+          "ora": "8.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "Spinella DOMENICO e Caponni TERESA",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "10.00",
+          "descrizione": "S. Messa",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "10.15",
+          "descrizione": "S. Messa (Per Catechesi)",
+          "intenzioni": null,
+          "luogo": "ORATORIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "DOMENICO, DOMENICA, ANTONIA, DOMENICO",
+          "luogo": "SANTUARIO"
+        }
+      ]
     }
-  ],
-  "note": "15 Novembre, Giornata mondiale dei Poveri: raccolta viveri prima e dopo le Santa Messe e nel pomeriggio in Oratorio"
+  ]
 }
