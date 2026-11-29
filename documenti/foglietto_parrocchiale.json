@@ -1,135 +1,15 @@
 {
   "parrocchia": "Parrocchia Tutti i Santi - Bianco",
-  "periodo": "dal 22 al 29 Novembre 2026",
+  "periodo": "dal 29 Novembre al 6 Dicembre 2026",
   "telefono": "0964 911 558",
   "giorni": [
-    {
-      "data": "Domenica 22",
-      "ricorrenza": "XXXIV del T.O. - Nostro Signore Gesù Cristo Re dell'Universo",
-      "celebrazioni": [
-        {
-          "ora": "8.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Spinella CONCETTA e Caponni REMO",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "10.00",
-          "descrizione": "S. Messa (Ringraziamento a S. Charbel)",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "10.15",
-          "descrizione": "S. Messa (Per Catechesi)",
-          "intenzioni": null,
-          "luogo": "ORATORIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa (Visita del Vescovo)",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Lunedì 23",
-      "ricorrenza": "S. Clemente I / S. Colombano",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "TITO Battaglia",
-          "luogo": "S. FRANCESCO"
-        }
-      ]
-    },
-    {
-      "data": "Martedì 24",
-      "ricorrenza": "Ss. Andrea Dung-Lac e Compagna",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "BENIAMINO Muscatello",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "17.45",
-          "descrizione": "Lectio Divina",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Mercoledì 25",
-      "ricorrenza": "S. Caterina di Alessandria",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Per le anime del Purgatorio e Defunti, MIMMO",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "19.00",
-          "descrizione": "Lectio Divina",
-          "intenzioni": null,
-          "luogo": "ORATORIO"
-        }
-      ]
-    },
-    {
-      "data": "Giovedì 26",
-      "ricorrenza": "S. Giacomo Alberione",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa (Segue ADORAZIONE EUCARISTICA)",
-          "intenzioni": "Paletta LEONARDO",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Venerdì 27",
-      "ricorrenza": "Beata Vergine Maria della Medaglia Miracolosa",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "MIMMO Gemelli",
-          "luogo": "S. FRANCESCO"
-        },
-        {
-          "ora": "21.00",
-          "descrizione": "Rosario con Supplica alla Madonna della Medaglia Miracolosa",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Sabato 28",
-      "ricorrenza": "S. Giacomo della Marca",
-      "celebrazioni": [
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": null,
-          "luogo": "S. MARINA"
-        }
-      ]
-    },
     {
       "data": "Domenica 29",
       "ricorrenza": "I Domenica di Avvento",
       "celebrazioni": [
         {
           "ora": "8.00",
-          "descrizione": "S. Messa",
+          "descrizione": "S. Messa (1° giorno NOVENA dell'IMMACOLATA)",
           "intenzioni": "Spinella DOMENICO e Caponni TERESA",
           "luogo": "SANTUARIO"
         },
@@ -149,6 +29,156 @@
           "ora": "17.00",
           "descrizione": "S. Messa",
           "intenzioni": "DOMENICO, DOMENICA, ANTONIA, DOMENICO",
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Lunedì 30",
+      "ricorrenza": "S. Andrea, apostolo",
+      "celebrazioni": [
+        {
+          "ora": "7.30",
+          "descrizione": "S. Messa (2° giorno NOVENA dell'IMMACOLATA)",
+          "intenzioni": "DOMENICO, FRANCESCO, ELISABETTA, GIUSEPPE",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "TRIGESIMO di POLEDRI CARLA",
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Martedì 1",
+      "ricorrenza": "S. Fiorenza",
+      "celebrazioni": [
+        {
+          "ora": "7.30",
+          "descrizione": "S. Messa (3° giorno NOVENA dell'IMMACOLATA)",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "Muldaca DOMENICO",
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Mercoledì 2",
+      "ricorrenza": "S. Viviana",
+      "celebrazioni": [
+        {
+          "ora": "7.30",
+          "descrizione": "S. Messa (4° giorno NOVENA dell'IMMACOLATA)",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "Def. Fam. CUZZOCREA e BRUMANA",
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Giovedì 3",
+      "ricorrenza": "S. Francesco Saverio",
+      "celebrazioni": [
+        {
+          "ora": "7.30",
+          "descrizione": "S. Messa (5° giorno NOVENA dell'IMMACOLATA)",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa (Segue ADORAZIONE EUCARISTICA)",
+          "intenzioni": "GIRLADO, CECILIA, GIUSEPPE, ELISABETTA",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "21.00",
+          "descrizione": "Adorazione Eucaristica",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Venerdì 4",
+      "ricorrenza": "S. Giovanni Damasceno",
+      "celebrazioni": [
+        {
+          "ora": "7.30",
+          "descrizione": "S. Messa (6° giorno NOVENA dell'IMMACOLATA)",
+          "intenzioni": "Cufari GIUSEPPE",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "BRUNO, FRANCESCA",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "21.00",
+          "descrizione": "S. Rosario",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Sabato 5",
+      "ricorrenza": "S. Crispina",
+      "celebrazioni": [
+        {
+          "ora": "7.30",
+          "descrizione": "S. Messa (7° giorno NOVENA dell'IMMACOLATA)",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "Scundi ROSA, Serafino BIAGIO",
+          "luogo": "S. MARINA"
+        }
+      ]
+    },
+    {
+      "data": "Domenica 6",
+      "ricorrenza": "II Domenica di Avvento",
+      "celebrazioni": [
+        {
+          "ora": "8.00",
+          "descrizione": "S. Messa (8° giorno NOVENA dell'IMMACOLATA)",
+          "intenzioni": "Lascala FRANCESCO, Cataldo CARMELA, Scruci VINCENZO, Salerno MICHELE",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "10.00",
+          "descrizione": "S. Messa",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "10.15",
+          "descrizione": "S. Messa (Per Catechesi)",
+          "intenzioni": null,
+          "luogo": "ORATORIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": null,
           "luogo": "SANTUARIO"
         }
       ]
