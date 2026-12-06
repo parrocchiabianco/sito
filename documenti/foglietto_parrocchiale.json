@@ -1,165 +1,15 @@
 {
   "parrocchia": "Parrocchia Tutti i Santi - Bianco",
-  "periodo": "dal 29 Novembre al 6 Dicembre 2026",
+  "periodo": "dal 6 al 13 Dicembre 2026",
   "telefono": "0964 911 558",
   "giorni": [
-    {
-      "data": "Domenica 29",
-      "ricorrenza": "I Domenica di Avvento",
-      "celebrazioni": [
-        {
-          "ora": "8.00",
-          "descrizione": "S. Messa (1° giorno NOVENA dell'IMMACOLATA)",
-          "intenzioni": "Spinella DOMENICO e Caponni TERESA",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "10.00",
-          "descrizione": "S. Messa",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "10.15",
-          "descrizione": "S. Messa (Per Catechesi)",
-          "intenzioni": null,
-          "luogo": "ORATORIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "DOMENICO, DOMENICA, ANTONIA, DOMENICO",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Lunedì 30",
-      "ricorrenza": "S. Andrea, apostolo",
-      "celebrazioni": [
-        {
-          "ora": "7.30",
-          "descrizione": "S. Messa (2° giorno NOVENA dell'IMMACOLATA)",
-          "intenzioni": "DOMENICO, FRANCESCO, ELISABETTA, GIUSEPPE",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "TRIGESIMO di POLEDRI CARLA",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Martedì 1",
-      "ricorrenza": "S. Fiorenza",
-      "celebrazioni": [
-        {
-          "ora": "7.30",
-          "descrizione": "S. Messa (3° giorno NOVENA dell'IMMACOLATA)",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Muldaca DOMENICO",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Mercoledì 2",
-      "ricorrenza": "S. Viviana",
-      "celebrazioni": [
-        {
-          "ora": "7.30",
-          "descrizione": "S. Messa (4° giorno NOVENA dell'IMMACOLATA)",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Def. Fam. CUZZOCREA e BRUMANA",
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Giovedì 3",
-      "ricorrenza": "S. Francesco Saverio",
-      "celebrazioni": [
-        {
-          "ora": "7.30",
-          "descrizione": "S. Messa (5° giorno NOVENA dell'IMMACOLATA)",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa (Segue ADORAZIONE EUCARISTICA)",
-          "intenzioni": "GIRLADO, CECILIA, GIUSEPPE, ELISABETTA",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "21.00",
-          "descrizione": "Adorazione Eucaristica",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Venerdì 4",
-      "ricorrenza": "S. Giovanni Damasceno",
-      "celebrazioni": [
-        {
-          "ora": "7.30",
-          "descrizione": "S. Messa (6° giorno NOVENA dell'IMMACOLATA)",
-          "intenzioni": "Cufari GIUSEPPE",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "BRUNO, FRANCESCA",
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "21.00",
-          "descrizione": "S. Rosario",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        }
-      ]
-    },
-    {
-      "data": "Sabato 5",
-      "ricorrenza": "S. Crispina",
-      "celebrazioni": [
-        {
-          "ora": "7.30",
-          "descrizione": "S. Messa (7° giorno NOVENA dell'IMMACOLATA)",
-          "intenzioni": null,
-          "luogo": "SANTUARIO"
-        },
-        {
-          "ora": "17.00",
-          "descrizione": "S. Messa",
-          "intenzioni": "Scundi ROSA, Serafino BIAGIO",
-          "luogo": "S. MARINA"
-        }
-      ]
-    },
     {
       "data": "Domenica 6",
       "ricorrenza": "II Domenica di Avvento",
       "celebrazioni": [
         {
           "ora": "8.00",
-          "descrizione": "S. Messa (8° giorno NOVENA dell'IMMACOLATA)",
+          "descrizione": "S. Messa (9° giorno NOVENA dell'IMMACOLATA)",
           "intenzioni": "Lascala FRANCESCO, Cataldo CARMELA, Scruci VINCENZO, Salerno MICHELE",
           "luogo": "SANTUARIO"
         },
@@ -178,7 +28,151 @@
         {
           "ora": "17.00",
           "descrizione": "S. Messa",
+          "intenzioni": "Borgia GUISEPPE, MARIA, Lascala ANGELA, ROSA, DOMENICO, Molluso FRANCESCO, PASQUALE, Callipari CATERINA, Rodà CATERINA",
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Lunedì 7",
+      "ricorrenza": "S. Ambrogio",
+      "celebrazioni": [
+        {
+          "ora": "7.30",
+          "descrizione": "S. Messa (9° giorno NOVENA dell'IMMACOLATA) - In Ringraziamento a Gesù e Maria",
           "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "16.30",
+          "descrizione": "Solenne Celebrazione della IMMACOLATA Patrone della Diocesi",
+          "intenzioni": null,
+          "luogo": "LOCRI"
+        }
+      ]
+    },
+    {
+      "data": "Martedì 8",
+      "ricorrenza": "Immacolata Concezione della B. V. Maria",
+      "celebrazioni": [
+        {
+          "ora": "8.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "Muscatello GIUSEPPE e Famigliari",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "10.00",
+          "descrizione": "S. Messa",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa - Segue Fiaccolata",
+          "intenzioni": "Maurici FRANCESCO",
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Mercoledì 9",
+      "ricorrenza": "S. Giovanni Diego Cuauhtlatoatzin",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "TRIGESIMO di MARIA PIPICELLI",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "17.45",
+          "descrizione": "Lectio Divina",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "19.00",
+          "descrizione": "Lectio Divina",
+          "intenzioni": null,
+          "luogo": "ORATORIO"
+        }
+      ]
+    },
+    {
+      "data": "Giovedì 10",
+      "ricorrenza": "Beata Vergine Maria di Loreto",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa (Segue ADORAZIONE EUCARISTICA)",
+          "intenzioni": "1° ANNIVERSARIO di BALDESSARRO PASQUALE",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "21.00",
+          "descrizione": "Adorazione Eucaristica",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Venerdì 11",
+      "ricorrenza": "S. Damaso I",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "ROCCO e ROSA Cavallo",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "21.00",
+          "descrizione": "S. Rosario",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        }
+      ]
+    },
+    {
+      "data": "Sabato 12",
+      "ricorrenza": "S. Beata Vergine Maria di Guadalupe",
+      "celebrazioni": [
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "Cufari ROCCO, ANTONIO, CATERINA, FRANCO, Gonzales FRANCESCO, CATERINA, ANTONIO, ALDO",
+          "luogo": "S. MARINA"
+        }
+      ]
+    },
+    {
+      "data": "Domenica 13",
+      "ricorrenza": "II Domenica di Avvento",
+      "celebrazioni": [
+        {
+          "ora": "8.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "PAOLA, ANTONIO, DOMENICO",
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "10.00",
+          "descrizione": "S. Messa",
+          "intenzioni": null,
+          "luogo": "SANTUARIO"
+        },
+        {
+          "ora": "10.15",
+          "descrizione": "S. Messa (Per Catechesi)",
+          "intenzioni": null,
+          "luogo": "ORATORIO"
+        },
+        {
+          "ora": "17.00",
+          "descrizione": "S. Messa",
+          "intenzioni": "1° ANNIVERSARIO di FIODIRISO MARIA",
           "luogo": "SANTUARIO"
         }
       ]
